@@ -12,9 +12,12 @@ it.mijorus.gearlever
 com.github.tchx84.Flatseal
 io.github.flattool.Warehouse
 net.davidotek.pupgui2
-org.freedesktop.Platform.VulkanLayer.MangoHud//23.08
-org.freedesktop.Platform.VulkanLayer.vkBasalt//23.08
-org.freedesktop.Platform.VulkanLayer.OBSVkCapture//23.08
+org.freedesktop.Platform.VulkanLayer.MangoHud//25.08
+org.freedesktop.Platform.VulkanLayer.vkBasalt//25.08
+org.freedesktop.Platform.VulkanLayer.OBSVkCapture//25.08
+org.freedesktop.Platform.VulkanLayer.MangoHud//26.08
+org.freedesktop.Platform.VulkanLayer.vkBasalt//26.08
+org.freedesktop.Platform.VulkanLayer.OBSVkCapture//26.08
 com.obsproject.Studio.Plugin.OBSVkCapture
 com.obsproject.Studio.Plugin.Gstreamer
 com.obsproject.Studio.Plugin.GStreamerVaapi
